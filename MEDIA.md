@@ -4,11 +4,20 @@
 
 [双峰示例](examples/preview.gif)展示独立标志层与场景合成的关系。标志、山景和桥景均由[示例代码](examples/demo.py)绘制。预览取自该程序生成的左右对照片，时长 6 秒，无声。示例代码、原创图形和动图及[双屏导演台截图](examples/director.webp)随项目采用 [MIT 许可证](LICENSE)。
 
+## 参考视频
+
+两支 MP4 原片放在 [GitHub Releases](https://github.com/KongsenAlan/logo-match-cut/releases/tag/reference-videos)，与安装包分开提供。
+
+- [重庆交通大学《行远》最终版](https://github.com/KongsenAlan/logo-match-cut/releases/download/reference-videos/xingyuan-final.mp4) · 高清四版，1920 × 1080，30 fps，共 1,454 帧。首帧为公路转角，第 05 镜是沿左轨向上行驶的和谐号。
+- [奔驰《Nature or Nothing》](https://github.com/KongsenAlan/logo-match-cut/releases/download/reference-videos/mercedes-benz-reference.mp4) · 1280 × 720，24 fps。用于研究白线、自然纹理与品牌标志之间的衔接。片尾署名 Mercedes-EQ。
+
+两支视频仅供观摩。项目的 MIT 许可证不涵盖这些视频及其中的摄影、配乐、校徽和品牌标志。相关权利归各自权利人，下载不代表获得剪辑、再发布或商业使用授权。
+
 ## 《行远》案例
 
 [逐镜复盘](references/行远逐镜复盘.md)介绍制作时的构图选择、反馈和修订方法。[时间轴](references/时间轴-行远.json)记录画幅、帧率、镜头边界、封面与回闪的取帧关系。它们可用于学习和安排新片节奏，无法单独还原学校成片。
 
-本仓库没有分发《行远》视频或抽帧、重庆交通大学校徽、校方影像、第三方摄影、参考广告、配乐和原片分层工程。提到的学校、品牌与产品用于说明案例。项目许可仅覆盖仓库中的原创内容。
+本项目未单独提供校徽原稿、底片、音轨、抖音节奏参考片或分层工程。提到的学校、品牌与产品用于说明案例。
 
 ## 丰田品牌概念片
 

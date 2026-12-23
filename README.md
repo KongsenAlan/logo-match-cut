@@ -4,11 +4,22 @@
 
 ![左边是独立的 Logo 描线，右边是同一笔白线经过山脊、桥塔与桥拱的合成效果](examples/preview.gif)
 
-*左边看独立动画，右边看画面如何对齐。同一条线跨过切点，继续往前画。*　[运行这个 6 秒示例](#运行示例) · [看双屏导演台](#双屏导演台)
+*左边看独立动画，右边看画面如何对齐。同一条线跨过切点，继续往前画。*　[下载两支参考视频](#参考视频) · [运行这个 6 秒示例](#运行示例) · [看双屏导演台](#双屏导演台)
 
 **先做好 Logo 动画，再让画面迎合 Logo。** Kongsen 在制作重庆交通大学宣传片《行远》时，把这套方法整理成了一个 Codex Skill。给它一枚校徽、一个品牌标志或一组字标，就能从笔画、轮廓和留白出发，设计分镜、试叠素材、剪辑出片。
 
 在《行远》里，公路转角接住第一笔，千厮门大桥的桁架接住菱形，轮胎的四道排水槽对应四层折线。到了盾构机这一镜，白线的内外两圈要分别对准加强环和刀盘外缘。对不齐时，先调机位、裁切或重做底片，保留校徽原来的比例。
+
+## 参考视频
+
+先看奔驰广告里的白线怎样从一个物体走到另一个物体，再看《行远》怎样用同样的方法画出一枚校徽。
+
+| 下载原片 | 时长与分辨率 | 建议暂停的位置 |
+| --- | --- | --- |
+| [重庆交通大学《行远》最终版](https://github.com/KongsenAlan/logo-match-cut/releases/download/reference-videos/xingyuan-final.mp4) | 48.48 秒 · 1080p | 停在 7.5 秒，千厮门大桥的红色桁架正好围住白色菱形。再看第 32 秒，白线沿钢环内缘画出一段圆弧。 |
+| [奔驰《Nature or Nothing》](https://github.com/KongsenAlan/logo-match-cut/releases/download/reference-videos/mercedes-benz-reference.mp4) | 30.13 秒 · 720p | 看第 7 到第 11 秒，熔岩、叶脉和老虎的嘴边依次接住同一段白弧。 |
+
+两支原片保留原声，单独放在 [GitHub Releases](https://github.com/KongsenAlan/logo-match-cut/releases/tag/reference-videos)，安装时无需下载。奔驰广告用于研究白线和实景的衔接。《行远》的 34 段切点取自另选的抖音节奏参考片。
 
 [看《行远》34 段逐镜复盘](references/行远逐镜复盘.md) · [了解标志怎么拆笔](references/标志动画.md) · [查看选材与返修方法](references/选景与修镜.md)
 
@@ -88,4 +99,4 @@ python3 examples/demo.py "$HOME/logo-demo"
 
 ## 许可与署名
 
-**Kongsen** · 代码、原创文档和双峰示例采用 [MIT 许可证](LICENSE)。仓库提供《行远》的逐镜复盘与时间轴，丰田概念片仅用于讲解制作方法。学校成片、校徽、品牌素材、参考广告、配乐和原始工程均未收录。详见[素材说明](MEDIA.md)。
+**Kongsen** · 代码、原创文档和双峰示例采用 [MIT 许可证](LICENSE)。两支参考视频及其中的配乐、标志和影像不在 MIT 许可范围内。详见[素材说明](MEDIA.md)。
