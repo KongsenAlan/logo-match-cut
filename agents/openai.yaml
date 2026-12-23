@@ -1,0 +1,4 @@
+interface:
+  display_name: "Logo 形随标动"
+  short_description: "先做独立标志动画，再用实景轮廓逐镜对齐，支持试镜、按镜号修改与合片核验"
+  default_prompt: "用 $logo-match-cut 根据我的标志、参考片与配乐制作一支 Logo 宣传片，让场景顺着标志动画变化，交付成片和能按镜号修改的工程。"
